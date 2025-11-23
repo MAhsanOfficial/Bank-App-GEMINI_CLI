@@ -1,0 +1,61 @@
+/* General Body Styles */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Main Title */
+h1 {
+    color: #0d6efd;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 2.5em;
+    font-weight: bold;
+    border-bottom: 2px solid #0d6efd;
+}
+
+/* Headers */
+h2, h3 {
+    color: #31333F;
+}
+
+/* Sidebar Styling */
+.css-1d391kg {
+    background-color: #f0f2f6 !important;
+}
+
+/* Metric Label in Sidebar */
+.css-1r6slb0 {
+    font-weight: bold;
+    color: #31333F;
+}
+
+/* Metric Value in Sidebar */
+.css-10y5sf6 {
+    font-size: 1.5em;
+    color: #0d6efd;
+}
+
+/* Buttons */
+.stButton>button {
+    border-radius: 20px;
+    border: 1px solid #0d6efd;
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px 24px;
+    font-size: 1em;
+}
+
+.stButton>button:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+/* Text Inputs */
+.stTextInput>div>div>input {
+    border-radius: 10px;
+}
+
+/* Number Inputs */
+.stNumberInput>div>div>input {
+    border-radius: 10px;
+}
